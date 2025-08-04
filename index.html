@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Portifolio</title>
+  </head>
+  <body>
+    <div class="particulas"></div>
+    <nav class="navegacao">
+      <ul class="menu">
+        <li><a href="#inicio" class="menu-link"> Inicio</a></li>
+        <li><a href="#sobre" class="menu-link"> Sobre Mim</a></li>
+        <li><a href="#projetos" class="menu-link"> Projetos</a></li>
+        <li><a href="#contato" class="menu-link"> Contato</a></li>
+      </ul>
+    </nav>
+
+    <main id="inicio" class="cabecalho">
+      <img src="./img/foto.png" class="foto-perfil" />
+      <h1>Rian Victor</h1>
+      <p class="cabecalho-sub-titulo">Estudante de Engenharia de Software</p>
+    </main>
+
+    <section id="sobre" class="sobre">
+      <h2 class="sobre-titulo">Sobre Mim</h2>
+      <div class="sobre-caixa">
+        <p class="sobre-paragrafo">
+          Sou estudante de Engenharia de Software com foco em desenvolvimento fullstack. Gosto de entender como tudo funciona — desde o que está por trás das aplicações até o que o usuário vê na tela. Estou sempre em busca de novos aprendizados, desafios e oportunidades que me ajudem a evoluir como desenvolvedor e contribuir com soluções práticas e eficientes.
+        </p>
+      </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+      <h2 class="projetos-titulos">Meus Projetos</h2>
+
+      <div class="projetos-caixa">
+        <div class="projeto-card">
+          <a href="https://github.com/RiaanVictor07/Pokedex">
+          <img src="./img/projeto1.png" class="projeto-imagem" />
+          <div class="caixa-textos-projetos">
+            </a>
+            <h3 class="info-projetos">Pokedex</h3>
+            <p class="paragrafo-projetos">
+              Uma Pokédex feita com HTML, CSS e JavaScript puro, utilizando a PokéAPI para buscar e exibir informações de Pokémon em tempo real.
+            </p>
+          </div>
+        </div>
+        <div class="projeto-card">
+          <a href="https://github.com/RiaanVictor07/Tela-Inicial-do-Spotify">
+            <img src="./img/projeto2.png" class="projeto-imagem" />
+            <div class="caixa-textos-projetos">
+          </a>
+            <h3 class="info-projetos">Tela inicial do Spotify</h3>
+            <p class="paragrafo-projetos">
+              Este projeto é uma reprodução da tela inicial do Spotify, desenvolvida com HTML, CSS e JavaScript, com foco em design moderno, layout responsivo e interatividade visual. Ideal para praticar conceitos de front-end e aprender com uma interface real.
+            </p>
+          </div>
+        </div>
+        <div class="projeto-card">
+          <a href="https://github.com/RiaanVictor07/Calculadora-de-investimento-">
+          <img src="./img/projeto3.png" class="projeto-imagem" />
+          <div class="caixa-textos-projetos">
+          </a>
+            <h3 class="info-projetos">Calculadora de investimentos</h3>
+            <p class="paragrafo-projetos">
+              Calculadora interativa para simulação de investimentos com juros compostos. Permite personalizar valores, prazos, rentabilidade e impostos — exibindo resultados por gráficos e tabelas mensais.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="contatos">
+      <h2 class="contato-titulo">Entre em Contato</h2>
+      <form
+        class="formulario-contato"
+        id="formulario"
+        onsubmit="enviarWhats(event)"
+      >
+        <div class="grupo-form">
+          <input placeholder="Nome" class="campo-form" id="nome" />
+        </div>
+
+        <div class="grupo-form">
+          <textarea
+            placeholder="Digite o sua mensagem"
+            class="campo-form"
+            rows="8"
+            id="mensagem"
+          ></textarea>
+        </div>
+        <button type="submit" class="botao-form">Enviar pro whatsapp</button>
+      </form>
+    </section>
+    <script>
+      function enviarWhats(event) {
+        event.preventDefault();
+
+        const nome = document.getElementById('nome').value;
+        const mensagem = document.getElementById('mensagem').value;
+        const telefone = '5521976218940';
+        const texto = `Olá! Me chamo ${nome} e gostaria de entrar em contato com você. ${mensagem} `;
+        const msgformatada = encodeURIComponent(texto);
+        const url = `https://whatsa.me/${telefone}/?t=${msgformatada}`;
+        window.open(url, '_blank');
+      }
+    </script>
+  </body>
+</html>
