@@ -21,9 +21,7 @@ O objetivo deste portfólio é ter um espaço profissional para mostrar quem sou
 - JavaScript  
 
 ## 📸 Preview
-<img src="./img/foto-projeto1.png">
-<img src="./img/foto-projeto2.png">
-<img src="./img/foto-projeto3.png">
+[Link do Portifólio](https://portifolio-omega-ten-67.vercel.app/)
 
 ## 📬 Contato
 
